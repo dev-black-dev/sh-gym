@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# AI scrapers that mirror site content — keep the club's photos off model-training sets
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://shfitness.ma/sitemap.xml

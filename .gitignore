@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# production build (recreate anytime with: npm run build)
+dist/
+
+# logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
+
+# editor folders
+.vscode/
+.idea/
